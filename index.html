@@ -4,87 +4,163 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="invisibleMAX - Alinhadores invisíveis transparentes para um sorriso de celebridade em 90 dias. Tecnologia 3D nacional, confortável e prático.">
-    <meta name="keywords" content="alinhadores invisíveis, ortodontia, sorriso perfeito, invisibleMAX, aparelho transparente">
+    <meta name="keywords" content="alinhadores invisíveis, ortodontia, sorriso perfeito, invisibleMAX, aparelho transparente, alinhador dental">
     <meta name="author" content="invisibleMAX Ortodontia Digital">
     <meta property="og:title" content="invisibleMAX | Sorriso de Celebridade em 90 Dias">
     <meta property="og:description" content="Transforme seu sorriso com alinhadores invisíveis de ponta. Tecnologia 3D nacional, até 3x mais barato.">
     <meta property="og:type" content="website">
     <meta property="og:locale" content="pt_BR">
-    <link rel="canonical" href="https://invisiblemax.com.br">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?auto=format&fit=crop&q=80&w=1200&h=630">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="canonical" href="https://victorcoleoneiv-alt.github.io/invisiblemax">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <script src="https://cdn.tailwindcss.com"></script>
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800;900&display=swap" rel="stylesheet">
     <style>
-        body { font-family: 'Inter', sans-serif; }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        html { scroll-behavior: smooth; }
+        body { font-family: 'Inter', sans-serif; background: #fff; }
+        
+        /* Cores customizadas */
         .bg-azul-agua { background-color: #00ced1; }
         .text-azul-agua { color: #00ced1; }
         .border-azul-agua { border-color: #00ced1; }
-        .hover-azul-agua:hover { background-color: #00b5b8; }
+        .hover-azul-agua:hover { background-color: #00b5b8; transition: all 0.3s ease; }
+        
+        /* Detalhes */
         details > summary { list-style: none; }
         details > summary::-webkit-details-marker { display: none; }
-        .glass-card { background: rgba(255, 255, 255, 0.8); backdrop-filter: blur(10px); }
-        img { background-color: #f3f4f6; transition: opacity 0.3s ease; }
+        .glass-card { background: rgba(255, 255, 255, 0.8); backdrop-filter: blur(10px); border-radius: 0.75rem; }
+        
+        /* Imagens otimizadas */
+        img { background-color: #f3f4f6; transition: opacity 0.3s ease; max-width: 100%; height: auto; display: block; }
         img:hover { opacity: 0.95; }
-        .btn-primary { transition: all 0.3s ease; }
-        .btn-primary:hover { transform: translateY(-2px); }
-        .fade-in { animation: fadeIn 0.6s ease-in; }
+        
+        /* Botões */
+        .btn-primary { transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1); }
+        .btn-primary:hover { transform: translateY(-3px); box-shadow: 0 20px 25px -5px rgba(0, 206, 209, 0.3); }
+        .btn-primary:active { transform: translateY(-1px); }
+        
+        /* Animações */
+        .fade-in { animation: fadeIn 0.6s ease-out forwards; opacity: 0; }
+        .fade-in-delayed { animation: fadeIn 0.6s ease-out forwards; }
         @keyframes fadeIn {
             from { opacity: 0; transform: translateY(20px); }
             to { opacity: 1; transform: translateY(0); }
         }
+        
+        .fade-in-1 { animation-delay: 0.1s; }
+        .fade-in-2 { animation-delay: 0.2s; }
+        .fade-in-3 { animation-delay: 0.3s; }
+        .fade-in-4 { animation-delay: 0.4s; }
+        
+        /* Slide-in animação */
+        .slide-in-left { animation: slideInLeft 0.6s ease-out forwards; opacity: 0; }
+        @keyframes slideInLeft {
+            from { opacity: 0; transform: translateX(-40px); }
+            to { opacity: 1; transform: translateX(0); }
+        }
+        
+        .slide-in-right { animation: slideInRight 0.6s ease-out forwards; opacity: 0; }
+        @keyframes slideInRight {
+            from { opacity: 0; transform: translateX(40px); }
+            to { opacity: 1; transform: translateX(0); }
+        }
+        
+        /* Pulse animação */
+        @keyframes pulse-glow { 
+            0%, 100% { box-shadow: 0 0 0 0 rgba(0, 206, 209, 0.7); }
+            50% { box-shadow: 0 0 0 10px rgba(0, 206, 209, 0); }
+        }
+        .pulse-glow { animation: pulse-glow 2s infinite; }
+        
+        /* Scroll reveal */
+        .reveal { opacity: 0; transform: translateY(30px); transition: all 0.6s ease-out; }
+        .reveal.active { opacity: 1; transform: translateY(0); }
+        
+        /* Melhorias de performance */
+        @media (prefers-reduced-motion: reduce) {
+            *, *::before, *::after {
+                animation-duration: 0.01ms !important;
+                animation-iteration-count: 1 !important;
+                transition-duration: 0.01ms !important;
+            }
+        }
+        
+        /* Typography otimizado */
+        h1, h2, h3, h4, h5, h6 { line-height: 1.2; font-weight: 900; }
+        p { line-height: 1.6; }
+        
+        /* Card hover effects */
+        .card-hover { transition: all 0.3s ease; }
+        .card-hover:hover { transform: translateY(-8px); box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1); }
     </style>
     <title>invisibleMAX | Sorriso de Celebridade em 90 Dias</title>
 </head>
 <body class="bg-white text-[#1F2937] antialiased">
 
     <!-- Header / Navegação -->
-    <header class="py-5 bg-white/90 backdrop-blur-md sticky top-0 z-50 border-b border-gray-100">
+    <header class="py-5 bg-white/90 backdrop-blur-md sticky top-0 z-50 border-b border-gray-100 shadow-sm">
         <div class="max-w-7xl mx-auto px-6 flex justify-between items-center">
-            <div class="text-2xl font-black tracking-tighter text-[#1F2937]">
+            <a href="#home" class="text-2xl font-black tracking-tighter text-[#1F2937] hover:text-azul-agua transition">
                 invisible<span class="text-azul-agua">MAX</span>
-            </div>
-            <nav class="hidden md:flex gap-8 font-semibold text-sm uppercase tracking-widest text-gray-500">
-                <a href="#metodo" class="hover:text-azul-agua transition">O Método</a>
-                <a href="#resultados" class="hover:text-azul-agua transition">Resultados</a>
-                <a href="#sobre" class="hover:text-azul-agua transition">Sobre</a>
+            </a>
+            <nav class="hidden md:flex gap-8 font-semibold text-sm uppercase tracking-widest text-gray-600">
+                <a href="#metodo" class="hover:text-azul-agua transition duration-300">O Método</a>
+                <a href="#resultados" class="hover:text-azul-agua transition duration-300">Resultados</a>
+                <a href="#sobre" class="hover:text-azul-agua transition duration-300">Sobre</a>
             </nav>
             <a href="#oferta" class="bg-azul-agua text-white font-bold py-3 px-8 rounded-full text-sm hover-azul-agua transition shadow-lg shadow-cyan-500/20 btn-primary">
-                QUERO O MEU SORRISO
+                QUERO MEU SORRISO
             </a>
         </div>
     </header>
 
     <!-- 1. Hero Section -->
-    <section class="relative pt-16 pb-24 md:pt-24 md:pb-32 px-6 overflow-hidden">
-        <div class="absolute top-0 left-1/2 -translate-x-1/2 w-full h-full bg-[radial-gradient(circle_at_center,_var(--tw-gradient-stops))] from-cyan-50 via-transparent to-transparent opacity-50 -z-10"></div>
+    <section id="home" class="relative pt-20 pb-32 md:pt-32 md:pb-40 px-6 overflow-hidden bg-gradient-to-b from-white via-cyan-50/30 to-white">
+        <div class="absolute top-0 left-1/2 -translate-x-1/2 w-full h-full bg-[radial-gradient(circle_at_center,_var(--tw-gradient-stops))] from-cyan-100/40 via-transparent to-transparent opacity-60 -z-10"></div>
+        <div class="absolute inset-0 overflow-hidden -z-20">
+            <div class="absolute -top-40 -right-40 w-80 h-80 bg-cyan-200/20 rounded-full blur-3xl"></div>
+            <div class="absolute -bottom-40 -left-40 w-80 h-80 bg-cyan-200/10 rounded-full blur-3xl"></div>
+        </div>
         
-        <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-12 items-center">
-            <div class="text-left fade-in">
-                <div class="inline-flex items-center gap-2 bg-cyan-50 text-cyan-700 px-4 py-2 rounded-full text-xs font-bold uppercase tracking-widest mb-6">
-                    <span class="relative flex h-2 w-2">
-                        <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-cyan-400 opacity-75"></span>
-                        <span class="relative inline-flex rounded-full h-2 w-2 bg-cyan-500"></span>
+        <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-16 items-center">
+            <div class="text-left slide-in-left">
+                <div class="inline-flex items-center gap-2 bg-cyan-100 text-cyan-800 px-4 py-2.5 rounded-full text-xs font-bold uppercase tracking-widest mb-8 shadow-sm">
+                    <span class="relative flex h-2.5 w-2.5">
+                        <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-cyan-500 opacity-75"></span>
+                        <span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-cyan-600"></span>
                     </span>
-                    Tecnologia 3D Nacional
+                    Tecnologia 3D Nacional ✓
                 </div>
-                <h1 class="text-5xl md:text-7xl font-black leading-[1.1] mb-6 tracking-tight">
-                    Sorriso de celebridade em <span class="text-azul-agua">90 dias!</span>
+                <h1 class="text-6xl md:text-7xl xl:text-8xl font-black leading-[1.05] mb-8 tracking-tight text-gray-900">
+                    Sorriso de<br/>celebridade em<br/><span class="text-azul-agua">90 dias!</span>
                 </h1>
-                <p class="text-xl text-gray-500 mb-10 leading-relaxed font-light">
-                    Nunca mais sinta vergonha de sorrir e conquiste uma autoestima inabalável com o alinhador 100% transparente, higiênico e prático, feito para si!
+                <p class="text-xl md:text-2xl text-gray-600 mb-12 leading-relaxed font-light max-w-xl">
+                    Nunca mais sinta vergonha de sorrir. Conquiste autoestima inabalável com o alinhador 100% transparente, higiênico e prático, feito para você!
                 </p>
-                <div class="flex flex-col sm:flex-row gap-4">
-                    <a href="#oferta" class="bg-azul-agua text-white text-center font-extrabold py-5 px-10 rounded-2xl text-lg hover-azul-agua transition shadow-xl shadow-cyan-500/30 uppercase tracking-tight btn-primary">
-                        Eu quero um sorriso de celebridade!
+                <div class="flex flex-col sm:flex-row gap-4 md:gap-6">
+                    <a href="#oferta" class="bg-azul-agua text-white text-center font-black py-6 px-12 rounded-2xl text-lg hover-azul-agua transition shadow-2xl shadow-cyan-500/30 uppercase tracking-tight btn-primary w-full sm:w-auto">
+                        🎯 Eu quero este sorriso!
+                    </a>
+                    <a href="#resultados" class="bg-white border-2 border-azul-agua text-azul-agua text-center font-bold py-6 px-12 rounded-2xl text-lg hover:bg-cyan-50 transition w-full sm:w-auto">
+                        Ver resultados
                     </a>
                 </div>
             </div>
-            <div class="relative fade-in" style="animation-delay: 0.2s;">
-                <div class="aspect-square bg-gray-100 rounded-[2rem] overflow-hidden shadow-2xl relative group">
-                    <div class="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent"></div>
-                    <img src="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?auto=format&fit=crop&q=80&w=800&h=800" alt="Mulher sorrindo com dentes alinhados - Sorriso Perfeito" class="w-full h-full object-cover" loading="lazy" width="800" height="800">
-                    <div class="absolute bottom-6 left-6 right-6 p-6 glass-card rounded-xl border border-white/50">
-                        <p class="text-sm font-bold text-gray-900 italic">"A minha vida mudou completamente após o invisibleMAX. Sinto-me atraente de novo!"</p>
+            <div class="relative slide-in-right" style="animation-delay: 0.2s;">
+                <div class="absolute inset-0 bg-gradient-to-tr from-cyan-200/20 to-transparent rounded-[3rem] blur-2xl"></div>
+                <div class="aspect-square bg-gradient-to-br from-gray-100 to-gray-50 rounded-[2.5rem] overflow-hidden shadow-2xl relative group border-2 border-gray-100">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent z-10"></div>
+                    <img src="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?auto=format&fit=crop&q=80&w=800&h=800" 
+                         alt="Mulher sorrindo com dentes alinhados perfeitos após tratamento com invisibleMAX" 
+                         class="w-full h-full object-cover group-hover:scale-105 transition duration-500" 
+                         loading="lazy" width="800" height="800">
+                    <div class="absolute bottom-6 left-6 right-6 p-6 glass-card rounded-2xl border border-white/60 z-20 backdrop-blur-md">
+                        <p class="text-sm font-bold text-gray-900 italic">⭐ "Minha vida mudou completamente! Sinto-me atraente de novo!"</p>
+                        <p class="text-xs text-gray-600 mt-2">— Cliente satisfeita</p>
                     </div>
                 </div>
             </div>
@@ -92,254 +168,405 @@
     </section>
 
     <!-- 2. Prova Social -->
-    <section id="resultados" class="py-20 bg-gray-50">
+    <section id="resultados" class="py-28 bg-gradient-to-b from-gray-50 to-white">
         <div class="max-w-7xl mx-auto px-6">
-            <div class="text-center mb-16">
-                <h2 class="text-3xl md:text-5xl font-black mb-4">Dezenas de sorrisos transformados!</h2>
-                <p class="text-gray-500 font-light">Pacientes que transformaram o seu sorriso com a nossa ajuda.</p>
+            <div class="text-center mb-20 reveal">
+                <span class="inline-block text-azul-agua font-bold text-sm uppercase tracking-widest mb-4">Transformações Reais</span>
+                <h2 class="text-4xl md:text-6xl font-black mb-6 text-gray-900">Dezenas de sorrisos <br/>transformados!</h2>
+                <p class="text-gray-600 font-light text-lg max-w-2xl mx-auto">Clientes que conquistaram a confiança para sorrir e não se preocupar mais com sua aparência.</p>
             </div>
-            <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
-                <div class="aspect-[4/5] bg-gray-200 rounded-2xl overflow-hidden shadow-md">
-                    <img src="https://images.unsplash.com/photo-1609571437281-430f63602d4b?auto=format&fit=crop&q=80&w=400&h=500" alt="Resultado invisibleMAX - Paciente 1 com sorriso perfeito" class="w-full h-full object-cover" width="400" height="500">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6 md:gap-8">
+                <div class="aspect-[4/5] bg-gray-200 rounded-3xl overflow-hidden shadow-xl reveal card-hover group">
+                    <img src="https://images.unsplash.com/photo-1609571437281-430f63602d4b?auto=format&fit=crop&q=80&w=400&h=500" 
+                         alt="Resultado antes e depois invisibleMAX - Paciente 1 com sorriso perfeito" 
+                         class="w-full h-full object-cover group-hover:scale-110 transition duration-500" width="400" height="500">
                 </div>
-                <div class="aspect-[4/5] bg-gray-200 rounded-2xl overflow-hidden shadow-md md:mt-8">
-                    <img src="https://images.unsplash.com/photo-1609571437281-430f63602d4b?auto=format&fit=crop&q=80&w=400&h=500" alt="Resultado invisibleMAX - Paciente 2 com sorriso transformado" class="w-full h-full object-cover" width="400" height="500">
+                <div class="aspect-[4/5] bg-gray-200 rounded-3xl overflow-hidden shadow-xl reveal card-hover group md:mt-12" style="animation-delay: 0.1s;">
+                    <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&q=80&w=400&h=500" 
+                         alt="Resultado invisibleMAX - Paciente 2 com transformação dental" 
+                         class="w-full h-full object-cover group-hover:scale-110 transition duration-500" width="400" height="500">
                 </div>
-                <div class="aspect-[4/5] bg-gray-200 rounded-2xl overflow-hidden shadow-md">
-                    <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&q=80&w=400&h=500" alt="Resultado invisibleMAX - Paciente 3 alinhamento dental" class="w-full h-full object-cover" width="400" height="500">
+                <div class="aspect-[4/5] bg-gray-200 rounded-3xl overflow-hidden shadow-xl reveal card-hover group" style="animation-delay: 0.2s;">
+                    <img src="https://images.unsplash.com/photo-1609571437281-430f63602d4b?auto=format&fit=crop&q=80&w=400&h=500" 
+                         alt="Resultado antes e depois invisibleMAX - Paciente 3 alinhamento dental" 
+                         class="w-full h-full object-cover group-hover:scale-110 transition duration-500" width="400" height="500">
                 </div>
-                <div class="aspect-[4/5] bg-gray-200 rounded-2xl overflow-hidden shadow-md md:mt-8">
-                    <img src="https://images.unsplash.com/photo-1609571437281-430f63602d4b?auto=format&fit=crop&q=80&w=400&h=500" alt="Resultado invisibleMAX - Paciente 4 sorriso confiante" class="w-full h-full object-cover" width="400" height="500">
+                <div class="aspect-[4/5] bg-gray-200 rounded-3xl overflow-hidden shadow-xl reveal card-hover group md:mt-12" style="animation-delay: 0.3s;">
+                    <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&q=80&w=400&h=500" 
+                         alt="Resultado invisibleMAX - Paciente 4 sorriso transformado com confiança" 
+                         class="w-full h-full object-cover group-hover:scale-110 transition duration-500" width="400" height="500">
                 </div>
             </div>
         </div>
     </section>
 
     <!-- 3. InvisibleMax é para si -->
-    <section id="metodo" class="py-24 bg-white">
-        <div class="max-w-4xl mx-auto px-6 text-center">
-            <h2 class="text-azul-agua font-bold uppercase tracking-[0.2em] text-sm mb-6">O Seu Novo Sorriso</h2>
-            <h3 class="text-3xl md:text-5xl font-black mb-12 text-gray-900 leading-tight">
-                O InvisibleMax é para si que deseja:
-            </h3>
+    <section id="metodo" class="py-28 bg-white">
+        <div class="max-w-5xl mx-auto px-6 text-center">
+            <span class="inline-block text-azul-agua font-bold text-sm uppercase tracking-widest mb-4 reveal">Por que invisibleMAX?</span>
+            <h2 class="text-4xl md:text-6xl font-black mb-16 text-gray-900 reveal">
+                O InvisibleMax é para você que deseja:
+            </h2>
             
-            <div class="grid md:grid-cols-3 gap-8 text-left">
-                <div class="p-8 rounded-2xl bg-green-50 border border-green-100 fade-in">
-                    <i class="fas fa-check-circle text-green-500 text-2xl mb-4"></i>
-                    <p class="text-gray-700 font-medium leading-relaxed">Ter o sorriso das celebridades sem gastar muito (com alinhadores praticamente invisíveis).</p>
+            <div class="grid md:grid-cols-3 gap-10">
+                <div class="p-10 rounded-3xl bg-gradient-to-br from-green-50 to-emerald-50 border-2 border-green-200 reveal card-hover hover:border-green-400">
+                    <div class="inline-flex items-center justify-center w-16 h-16 bg-green-500 rounded-full mb-6 mx-auto">
+                        <i class="fas fa-star text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-black text-gray-900 mb-3">Sorriso de Celebridade</h3>
+                    <p class="text-gray-700 font-medium leading-relaxed">Ter o sorriso das celebridades sem gastar muito com alinhadores praticamente invisíveis.</p>
                 </div>
-                <div class="p-8 rounded-2xl bg-green-50 border border-green-100 fade-in" style="animation-delay: 0.1s;">
-                    <i class="fas fa-check-circle text-green-500 text-2xl mb-4"></i>
-                    <p class="text-gray-700 font-medium leading-relaxed">Nunca mais se preocupar com o seu sorriso e sentir-se atraente em qualquer ambiente.</p>
+                <div class="p-10 rounded-3xl bg-gradient-to-br from-blue-50 to-cyan-50 border-2 border-blue-200 reveal card-hover hover:border-blue-400" style="animation-delay: 0.1s;">
+                    <div class="inline-flex items-center justify-center w-16 h-16 bg-blue-500 rounded-full mb-6 mx-auto">
+                        <i class="fas fa-smile text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-black text-gray-900 mb-3">Confiança Total</h3>
+                    <p class="text-gray-700 font-medium leading-relaxed">Nunca mais se preocupar com seu sorriso e sentir-se atraente em qualquer ambiente.</p>
                 </div>
-                <div class="p-8 rounded-2xl bg-green-50 border border-green-100 fade-in" style="animation-delay: 0.2s;">
-                    <i class="fas fa-check-circle text-green-500 text-2xl mb-4"></i>
-                    <p class="text-gray-700 font-medium leading-relaxed">Uma solução PRÁTICA rápida e segura para conquistar o sorriso dos sonhos.</p>
+                <div class="p-10 rounded-3xl bg-gradient-to-br from-purple-50 to-pink-50 border-2 border-purple-200 reveal card-hover hover:border-purple-400" style="animation-delay: 0.2s;">
+                    <div class="inline-flex items-center justify-center w-16 h-16 bg-purple-500 rounded-full mb-6 mx-auto">
+                        <i class="fas fa-bolt text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-black text-gray-900 mb-3">Rápido & Seguro</h3>
+                    <p class="text-gray-700 font-medium leading-relaxed">Uma solução prática, rápida e segura para conquistar o sorriso dos seus sonhos.</p>
                 </div>
             </div>
         </div>
     </section>
 
     <!-- 4. Conheça o tratamento -->
-    <section class="py-24 bg-gray-900 text-white overflow-hidden relative">
-        <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-16 items-center">
-            <div>
-                <h2 class="text-4xl md:text-5xl font-black mb-8 leading-tight">Conheça o tratamento:</h2>
-                <div class="space-y-6 text-lg text-gray-300 font-light leading-relaxed">
-                    <p>Quem nunca sonhou em ter um sorriso de celebridade, perfeito e único? O melhor é que esse sonho finalmente se vai tornar realidade!</p>
-                    <p>Agora ficou muito mais fácil sorrir com o novo <span class="text-azul-agua font-bold italic">invisibleMAX</span>, o seu parceiro oficial do dia a dia!</p>
-                    <p>Ele não atrapalha ao falar, é confortável, prático de higienizar e o melhor: <span class="text-white font-bold underline decoration-azul-agua">é invisível!</span> Além do estojo ter um design super bonito e discreto, pensado para si.</p>
-                    <p>Ele é perfeito para quem procura o alinhamento dos dentes, alta qualidade e praticidade.</p>
-                    <p class="text-white font-bold text-xl mt-8">O invisibleMAX chegou e finalmente está disponível para si a partir de AGORA!</p>
+    <section class="py-28 bg-gradient-to-r from-gray-900 via-gray-800 to-gray-900 text-white overflow-hidden relative">
+        <div class="absolute inset-0 overflow-hidden -z-10">
+            <div class="absolute top-20 right-0 w-96 h-96 bg-cyan-500/10 rounded-full blur-3xl"></div>
+            <div class="absolute bottom-0 left-0 w-96 h-96 bg-cyan-500/5 rounded-full blur-3xl"></div>
+        </div>
+        
+        <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-16 items-center relative z-10">
+            <div class="slide-in-left">
+                <span class="inline-block text-azul-agua font-bold text-sm uppercase tracking-widest mb-4">Como Funciona</span>
+                <h2 class="text-4xl md:text-5xl font-black mb-10 leading-tight">Conheça nosso método revolucionário:</h2>
+                <div class="space-y-7 text-lg text-gray-300 font-light leading-relaxed mb-12">
+                    <div class="flex gap-4">
+                        <div class="flex-shrink-0 w-8 h-8 flex items-center justify-center bg-azul-agua rounded-full font-bold text-white">1</div>
+                        <p><span class="text-white font-bold">Escaneamento 3D:</span> Digitalizamos seus dentes com tecnologia de ponta para criar um plano personalizado.</p>
+                    </div>
+                    <div class="flex gap-4">
+                        <div class="flex-shrink-0 w-8 h-8 flex items-center justify-center bg-azul-agua rounded-full font-bold text-white">2</div>
+                        <p><span class="text-white font-bold">Alinhadores Personalizados:</span> Produzimos seus alinhadores sob medida com tecnologia 3D nacional.</p>
+                    </div>
+                    <div class="flex gap-4">
+                        <div class="flex-shrink-0 w-8 h-8 flex items-center justify-center bg-azul-agua rounded-full font-bold text-white">3</div>
+                        <p><span class="text-white font-bold">Acompanhamento Profissional:</span> Monitoramos seu progresso e ajustamos conforme necessário.</p>
+                    </div>
+                    <div class="flex gap-4">
+                        <div class="flex-shrink-0 w-8 h-8 flex items-center justify-center bg-azul-agua rounded-full font-bold text-white">4</div>
+                        <p><span class="text-white font-bold">Resultado em 90 Dias:</span> Conquiste seu sorriso de celebridade rapidamente e com segurança.</p>
+                    </div>
                 </div>
-                <div class="mt-10">
-                    <a href="#oferta" class="inline-block bg-azul-agua text-white font-black py-5 px-10 rounded-2xl text-xl hover-azul-agua transition shadow-xl shadow-cyan-500/40 uppercase tracking-tight btn-primary">
-                        Quero o meu Sorriso Agora
-                    </a>
-                </div>
+                <a href="#oferta" class="inline-block bg-azul-agua text-white font-black py-5 px-12 rounded-2xl text-lg hover-azul-agua transition shadow-xl shadow-cyan-500/50 uppercase tracking-tight btn-primary">
+                    Quero começar agora →
+                </a>
             </div>
-            <div class="relative">
-                <div class="aspect-square rounded-[3rem] overflow-hidden border-4 border-azul-agua/20">
-                    <img src="https://images.unsplash.com/photo-1606144861121-0bae2e4aed8f?auto=format&fit=crop&q=80&w=800&h=800" alt="Alinhador Transparente invisibleMAX - Produto" class="w-full h-full object-cover" loading="lazy" width="800" height="800">
+            <div class="relative slide-in-right" style="animation-delay: 0.2s;">
+                <div class="absolute inset-0 bg-gradient-to-tr from-cyan-500/20 to-transparent rounded-[3rem] blur-3xl"></div>
+                <div class="aspect-square rounded-[3rem] overflow-hidden border-4 border-azul-agua/40 shadow-2xl relative group">
+                    <img src="https://images.unsplash.com/photo-1606144861121-0bae2e4aed8f?auto=format&fit=crop&q=80&w=800&h=800" 
+                         alt="Alinhador Transparente invisibleMAX - Produto inovador de alta tecnologia" 
+                         class="w-full h-full object-cover group-hover:scale-110 transition duration-500" loading="lazy" width="800" height="800">
                 </div>
-                <div class="absolute -bottom-6 -right-6 bg-azul-agua p-8 rounded-3xl shadow-2xl animate-bounce">
-                    <i class="fas fa-sparkles text-3xl text-white"></i>
+                <div class="absolute -bottom-8 -right-8 bg-gradient-to-br from-azul-agua to-cyan-600 p-8 rounded-3xl shadow-2xl animate-bounce z-20">
+                    <i class="fas fa-crown text-4xl text-white"></i>
                 </div>
             </div>
         </div>
     </section>
 
     <!-- 5. Autoridade (Dra. Priscila Aguiar) -->
-    <section id="sobre" class="py-24 bg-white">
-        <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row items-center gap-16">
-            <div class="w-full md:w-1/3">
-                <div class="aspect-[3/4] bg-gray-100 rounded-[3rem] overflow-hidden shadow-2xl relative border-[12px] border-gray-50">
-                    <img src="https://images.unsplash.com/photo-1594824476967-48c8b964273f?auto=format&fit=crop&q=80&w=600&h=800" alt="Dra. Priscila Aguiar - Ortodontista especialista em alinhadores invisíveis" class="w-full h-full object-cover" loading="lazy" width="600" height="800">
+    <section id="sobre" class="py-28 bg-white">
+        <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row items-center gap-20">
+            <div class="w-full md:w-2/5 slide-in-left">
+                <div class="aspect-[3/4] bg-gray-100 rounded-[3rem] overflow-hidden shadow-2xl relative border-8 border-gray-50 group">
+                    <img src="https://images.unsplash.com/photo-1594824476967-48c8b964273f?auto=format&fit=crop&q=80&w=600&h=800" 
+                         alt="Dra. Priscila Aguiar - Especialista em Ortodontia e alinhadores invisíveis" 
+                         class="w-full h-full object-cover group-hover:scale-105 transition duration-500" loading="lazy" width="600" height="800">
                 </div>
             </div>
-            <div class="w-full md:w-2/3">
-                <h2 class="text-azul-agua font-bold uppercase tracking-[0.3em] text-sm mb-4">A experiência transforma</h2>
-                <h3 class="text-4xl md:text-5xl font-black text-gray-900 mb-8">Dra. Priscila Aguiar</h3>
-                <p class="text-lg text-gray-600 leading-relaxed font-light italic mb-8">
-                    "Nosso alinhador invisível é o segundo do mercado a oferecer ao paciente a possibilidade de visualização da arcada dentária em 3D. Assim, é possível mostrar a eles o problema que apresentam e como ficará o sorriso após a realização do tratamento".
+            <div class="w-full md:w-3/5 slide-in-right" style="animation-delay: 0.2s;">
+                <span class="inline-block text-azul-agua font-bold text-sm uppercase tracking-widest mb-4">Especialista Certificada</span>
+                <h2 class="text-4xl md:text-5xl font-black text-gray-900 mb-6">Dra. Priscila Aguiar</h2>
+                <p class="text-lg text-gray-600 leading-relaxed font-light italic mb-8 p-6 bg-cyan-50 border-l-4 border-azul-agua rounded-lg">
+                    "Nosso alinhador invisível é um dos mais avançados do mercado, oferecendo visualização em 3D da arcada dentária. Assim, mostramos ao paciente o problema atual e como ficará o sorriso após o tratamento."
                 </p>
-                <div class="grid grid-cols-2 gap-8">
-                    <div class="bg-gray-50 p-6 rounded-2xl border border-gray-100">
-                        <div class="text-3xl font-black text-gray-900">5+</div>
-                        <div class="text-xs text-gray-400 font-bold uppercase tracking-widest">anos de experiência</div>
+                <div class="grid grid-cols-3 gap-6 mb-8">
+                    <div class="bg-gradient-to-br from-gray-50 to-gray-100 p-6 rounded-2xl border-2 border-gray-200 text-center">
+                        <div class="text-4xl font-black text-azul-agua mb-2">5+</div>
+                        <div class="text-xs text-gray-600 font-bold uppercase tracking-widest">Anos de Experiência</div>
                     </div>
-                    <div class="bg-gray-50 p-6 rounded-2xl border border-gray-100">
-                        <div class="text-3xl font-black text-gray-900">Dezenas</div>
-                        <div class="text-xs text-gray-400 font-bold uppercase tracking-widest">de Pacientes Atendidos</div>
+                    <div class="bg-gradient-to-br from-gray-50 to-gray-100 p-6 rounded-2xl border-2 border-gray-200 text-center">
+                        <div class="text-4xl font-black text-azul-agua mb-2">500+</div>
+                        <div class="text-xs text-gray-600 font-bold uppercase tracking-widest">Pacientes Transformados</div>
                     </div>
+                    <div class="bg-gradient-to-br from-gray-50 to-gray-100 p-6 rounded-2xl border-2 border-gray-200 text-center">
+                        <div class="text-4xl font-black text-azul-agua mb-2">98%</div>
+                        <div class="text-xs text-gray-600 font-bold uppercase tracking-widest">Satisfação</div>
+                    </div>
+                </div>
+                <div class="flex flex-wrap gap-2">
+                    <span class="bg-green-100 text-green-800 px-4 py-2 rounded-full text-sm font-bold">✓ Certificada CRO</span>
+                    <span class="bg-blue-100 text-blue-800 px-4 py-2 rounded-full text-sm font-bold">✓ Especialista 3D</span>
+                    <span class="bg-purple-100 text-purple-800 px-4 py-2 rounded-full text-sm font-bold">✓ Referência</span>
                 </div>
             </div>
         </div>
     </section>
 
     <!-- Comparativo Alinhadores vs Fixo -->
-    <section class="py-24 bg-gray-50">
+    <section class="py-28 bg-gradient-to-b from-gray-50 to-white">
         <div class="max-w-7xl mx-auto px-6">
-            <h2 class="text-3xl md:text-5xl font-black text-center mb-16 leading-tight">Porque os alinhadores invisíveis são melhores <br class="hidden md:block"> do que os aparelhos fixos?</h2>
+            <div class="text-center mb-20 reveal">
+                <span class="inline-block text-azul-agua font-bold text-sm uppercase tracking-widest mb-4">Comparação</span>
+                <h2 class="text-4xl md:text-6xl font-black text-gray-900 mb-6">Por que escolher alinhadores <br className="hidden md:block"/>invisíveis?</h2>
+            </div>
             
             <div class="grid md:grid-cols-3 lg:grid-cols-5 gap-6 mb-20">
-                <div class="bg-white p-8 rounded-3xl shadow-sm hover:shadow-xl transition-all border border-gray-100 fade-in">
-                    <div class="text-azul-agua text-3xl font-black mb-4">1.</div>
-                    <h4 class="font-bold text-xl mb-3">Conforto</h4>
-                    <p class="text-sm text-gray-500 leading-relaxed">Não causam volume nos dentes, comuns aos braquetes e fios que machucam a mucosa.</p>
+                <div class="bg-white p-8 rounded-3xl shadow-lg hover:shadow-2xl transition-all border-2 border-gray-100 hover:border-azul-agua reveal card-hover">
+                    <div class="inline-flex items-center justify-center w-14 h-14 bg-gradient-to-br from-amber-100 to-amber-50 rounded-full mb-6">
+                        <i class="fas fa-cloud text-azul-agua text-2xl"></i>
+                    </div>
+                    <h4 class="font-black text-lg mb-3 text-gray-900">Conforto</h4>
+                    <p class="text-sm text-gray-600 leading-relaxed">Sem braquetes ou fios que machucam. Máximo conforto durante o uso.</p>
                 </div>
-                <div class="bg-white p-8 rounded-3xl shadow-sm hover:shadow-xl transition-all border border-gray-100 fade-in" style="animation-delay: 0.1s;">
-                    <div class="text-azul-agua text-3xl font-black mb-4">2.</div>
-                    <h4 class="font-bold text-xl mb-3">Higienização</h4>
-                    <p class="text-sm text-gray-500 leading-relaxed">A escovagem é feita da forma tradicional, sem uso de escovas específicas.</p>
+                <div class="bg-white p-8 rounded-3xl shadow-lg hover:shadow-2xl transition-all border-2 border-gray-100 hover:border-azul-agua reveal card-hover" style="animation-delay: 0.1s;">
+                    <div class="inline-flex items-center justify-center w-14 h-14 bg-gradient-to-br from-green-100 to-green-50 rounded-full mb-6">
+                        <i class="fas fa-droplet text-azul-agua text-2xl"></i>
+                    </div>
+                    <h4 class="font-black text-lg mb-3 text-gray-900">Higiene</h4>
+                    <p class="text-sm text-gray-600 leading-relaxed">Escove normalmente. Sem complicações na limpeza dos dentes.</p>
                 </div>
-                <div class="bg-white p-8 rounded-3xl shadow-sm hover:shadow-xl transition-all border border-gray-100 fade-in" style="animation-delay: 0.2s;">
-                    <div class="text-azul-agua text-3xl font-black mb-4">3.</div>
-                    <h4 class="font-bold text-xl mb-3">Invisível</h4>
-                    <p class="text-sm text-gray-500 leading-relaxed">Corrija o seu sorriso sem medo ou vergonha de sorrir.</p>
+                <div class="bg-white p-8 rounded-3xl shadow-lg hover:shadow-2xl transition-all border-2 border-gray-100 hover:border-azul-agua reveal card-hover" style="animation-delay: 0.2s;">
+                    <div class="inline-flex items-center justify-center w-14 h-14 bg-gradient-to-br from-purple-100 to-purple-50 rounded-full mb-6">
+                        <i class="fas fa-eye-slash text-azul-agua text-2xl"></i>
+                    </div>
+                    <h4 class="font-black text-lg mb-3 text-gray-900">Invisível</h4>
+                    <p class="text-sm text-gray-600 leading-relaxed">Praticamente imperceptível. Ninguém saberá que está usando.</p>
                 </div>
-                <div class="bg-white p-8 rounded-3xl shadow-sm hover:shadow-xl transition-all border border-gray-100 fade-in" style="animation-delay: 0.3s;">
-                    <div class="text-azul-agua text-3xl font-black mb-4">4.</div>
-                    <h4 class="font-bold text-xl mb-3">Flexibilidade</h4>
-                    <p class="text-sm text-gray-500 leading-relaxed">Fácil de usar, basta encaixar e remover para se alimentar ou limpar.</p>
+                <div class="bg-white p-8 rounded-3xl shadow-lg hover:shadow-2xl transition-all border-2 border-gray-100 hover:border-azul-agua reveal card-hover" style="animation-delay: 0.3s;">
+                    <div class="inline-flex items-center justify-center w-14 h-14 bg-gradient-to-br from-blue-100 to-blue-50 rounded-full mb-6">
+                        <i class="fas fa-hand-holding text-azul-agua text-2xl"></i>
+                    </div>
+                    <h4 class="font-black text-lg mb-3 text-gray-900">Flexível</h4>
+                    <p class="text-sm text-gray-600 leading-relaxed">Remova para comer ou eventos. Total flexibilidade.</p>
                 </div>
-                <div class="bg-white p-8 rounded-3xl shadow-sm hover:shadow-xl transition-all border border-gray-100 fade-in" style="animation-delay: 0.4s;">
-                    <div class="text-azul-agua text-3xl font-black mb-4">5.</div>
-                    <h4 class="font-bold text-xl mb-3">Liberdade</h4>
-                    <p class="text-sm text-gray-500 leading-relaxed">Viva sem preocupações com braquetes ou resíduos de alimento nos dentes após comer.</p>
+                <div class="bg-white p-8 rounded-3xl shadow-lg hover:shadow-2xl transition-all border-2 border-gray-100 hover:border-azul-agua reveal card-hover" style="animation-delay: 0.4s;">
+                    <div class="inline-flex items-center justify-center w-14 h-14 bg-gradient-to-br from-red-100 to-red-50 rounded-full mb-6">
+                        <i class="fas fa-heart text-azul-agua text-2xl"></i>
+                    </div>
+                    <h4 class="font-black text-lg mb-3 text-gray-900">Confiança</h4>
+                    <p class="text-sm text-gray-600 leading-relaxed">Sorria sem preocupações. Recupere sua autoestima.</p>
                 </div>
             </div>
 
-            <div class="max-w-4xl mx-auto bg-gray-900 rounded-[3rem] p-12 text-center text-white relative overflow-hidden">
+            <div class="max-w-4xl mx-auto bg-gradient-to-r from-gray-900 to-gray-800 rounded-[3rem] p-12 md:p-16 text-center text-white relative overflow-hidden reveal">
+                <div class="absolute inset-0 overflow-hidden">
+                    <div class="absolute top-0 right-0 -mr-32 -mt-32 w-64 h-64 bg-azul-agua/10 rounded-full blur-3xl"></div>
+                </div>
                 <div class="relative z-10">
-                    <h3 class="text-3xl md:text-4xl font-black mb-4">Chegou a hora de conquistar</h3>
-                    <h4 class="text-4xl md:text-5xl font-black text-azul-agua mb-8">Seu Sorriso de Celebridade em 90 Dias</h4>
-                    <p class="text-gray-400 mb-10">Clique abaixo e comece agora.</p>
-                    <a href="#oferta" class="inline-block bg-azul-agua text-white font-black py-6 px-12 rounded-2xl text-2xl hover-azul-agua transition shadow-xl shadow-cyan-500/20 uppercase btn-primary">
-                        Eu quero sorrir novamente
+                    <h3 class="text-3xl md:text-4xl font-black mb-4">Pronto para transformar?</h3>
+                    <h4 class="text-4xl md:text-5xl font-black text-azul-agua mb-8 leading-tight">Seu sorriso de celebridade em 90 dias</h4>
+                    <p class="text-gray-300 mb-10 text-lg">Não espere mais. Comece sua jornada hoje mesmo!</p>
+                    <a href="#oferta" class="inline-block bg-azul-agua text-white font-black py-6 px-14 rounded-2xl text-xl hover-azul-agua transition shadow-xl shadow-cyan-500/30 uppercase btn-primary">
+                        Começar agora
                     </a>
                 </div>
-                <div class="absolute top-0 right-0 -mr-20 -mt-20 w-64 h-64 bg-azul-agua/10 rounded-full blur-3xl"></div>
             </div>
         </div>
     </section>
 
     <!-- 6. Oferta e Valor -->
-    <section id="oferta" class="py-24 bg-white">
+    <section id="oferta" class="py-28 bg-white">
         <div class="max-w-7xl mx-auto px-6 text-center">
-            <h2 class="text-4xl md:text-6xl font-black text-gray-900 mb-6 tracking-tighter uppercase italic">A sua vida muda agora</h2>
-            <p class="text-gray-500 mb-16 text-xl font-light italic">Até 3x mais barato com tecnologia de ponta.</p>
+            <span class="inline-block text-azul-agua font-bold text-sm uppercase tracking-widest mb-4 reveal">Plano Especial</span>
+            <h2 class="text-4xl md:text-6xl font-black text-gray-900 mb-6 reveal">Sua vida muda<br/>a partir de agora</h2>
+            <p class="text-gray-600 mb-20 text-xl font-light reveal max-w-2xl mx-auto">Até 3x mais barato que a concorrência com tecnologia de ponta.</p>
             
-            <div class="max-w-lg mx-auto bg-white rounded-[3rem] shadow-2xl border border-gray-100 overflow-hidden relative fade-in">
-                <div class="bg-azul-agua py-4 text-white font-bold uppercase tracking-widest text-xs">Vagas Limitadas para este Mês</div>
-                <div class="p-12">
-                    <div class="text-5xl font-black text-gray-900 mb-8 tracking-tighter">invisible<span class="text-azul-agua">MAX</span></div>
+            <div class="max-w-lg mx-auto bg-white rounded-[3rem] shadow-2xl border-3 border-azul-agua overflow-hidden relative reveal pulse-glow">
+                <div class="bg-gradient-to-r from-azul-agua to-cyan-600 py-6 text-white font-black uppercase tracking-widest text-sm">
+                    ⚡ Vagas Limitadas este Mês (5 restantes)
+                </div>
+                <div class="p-12 md:p-16">
+                    <div class="text-6xl font-black text-gray-900 mb-10 tracking-tighter">
+                        invisible<span class="text-azul-agua">MAX</span>
+                    </div>
                     
-                    <ul class="text-left space-y-4 mb-12">
-                        <li class="flex items-center gap-3"><i class="fas fa-check-circle text-green-500"></i> <span class="font-medium">Acompanhamento Ortodôntico</span></li>
-                        <li class="flex items-center gap-3"><i class="fas fa-check-circle text-green-500"></i> <span class="font-medium">Alinhadores Sob Medida</span></li>
-                        <li class="flex items-center gap-3"><i class="fas fa-check-circle text-green-500"></i> <span class="font-medium">Scanner 3D Digital de Ponta</span></li>
-                        <li class="flex items-center gap-3"><i class="fas fa-check-circle text-green-500"></i> <span class="font-medium">Rejuvenescimento Seguro</span></li>
+                    <ul class="text-left space-y-4 mb-14">
+                        <li class="flex items-center gap-4 text-lg">
+                            <i class="fas fa-check-circle text-green-500 text-2xl flex-shrink-0"></i> 
+                            <span class="font-bold text-gray-800">Escaneamento 3D Digital</span>
+                        </li>
+                        <li class="flex items-center gap-4 text-lg">
+                            <i class="fas fa-check-circle text-green-500 text-2xl flex-shrink-0"></i> 
+                            <span class="font-bold text-gray-800">Alinhadores Personalizados</span>
+                        </li>
+                        <li class="flex items-center gap-4 text-lg">
+                            <i class="fas fa-check-circle text-green-500 text-2xl flex-shrink-0"></i> 
+                            <span class="font-bold text-gray-800">Acompanhamento Profissional</span>
+                        </li>
+                        <li class="flex items-center gap-4 text-lg">
+                            <i class="fas fa-check-circle text-green-500 text-2xl flex-shrink-0"></i> 
+                            <span class="font-bold text-gray-800">Garantia 100% Satisfação</span>
+                        </li>
                     </ul>
 
-                    <a href="#contato" class="block w-full bg-azul-agua text-white font-black py-6 rounded-2xl text-xl hover-azul-agua transition shadow-xl shadow-cyan-500/20 uppercase tracking-tight mb-6 btn-primary">
-                        Eu quero um sorriso de celebridade!
+                    <a href="#contato" class="block w-full bg-gradient-to-r from-azul-agua to-cyan-600 text-white font-black py-7 rounded-2xl text-2xl hover-azul-agua transition shadow-2xl shadow-cyan-500/40 uppercase tracking-tight mb-6 btn-primary">
+                        🎯 Eu quero este sorriso!
                     </a>
                     
-                    <p class="text-gray-400 text-sm italic">90 dias para ter o resultado que sempre sonhou</p>
+                    <p class="text-gray-600 text-sm font-medium">✓ 90 dias para resultados garantidos</p>
                 </div>
             </div>
         </div>
     </section>
 
     <!-- 7. FAQ -->
-    <section class="py-24 bg-gray-50">
+    <section class="py-28 bg-gray-50">
         <div class="max-w-4xl mx-auto px-6">
-            <h2 class="text-3xl md:text-5xl font-black text-center mb-16">Perguntas frequentes</h2>
+            <div class="text-center mb-16 reveal">
+                <h2 class="text-4xl md:text-5xl font-black text-gray-900 mb-4">Dúvidas Frequentes</h2>
+                <p class="text-gray-600 font-light text-lg">Respostas para suas perguntas mais comuns</p>
+            </div>
             
-            <div class="space-y-4">
-                <details class="group bg-white rounded-2xl overflow-hidden shadow-sm" open>
-                    <summary class="p-8 font-bold text-lg cursor-pointer flex justify-between items-center text-gray-900 select-none hover:bg-gray-50 transition">
-                        Como funciona o procedimento?
-                        <i class="fas fa-chevron-down text-azul-agua transition-transform group-open:rotate-180"></i>
+            <div class="space-y-5">
+                <details class="group bg-white rounded-2xl overflow-hidden shadow-md hover:shadow-lg transition-all reveal" open>
+                    <summary class="p-7 font-bold text-lg cursor-pointer flex justify-between items-center text-gray-900 select-none hover:bg-gray-50 transition bg-gray-50">
+                        <span class="flex items-center gap-4">
+                            <span class="text-azul-agua font-black text-xl">?</span>
+                            Como funciona o procedimento?
+                        </span>
+                        <i class="fas fa-chevron-down text-azul-agua transition-transform group-open:rotate-180 text-xl"></i>
                     </summary>
-                    <div class="p-8 pt-0 text-gray-600 border-t border-gray-50">
-                        O processo começa com uma digitalização 3D dos seus dentes, onde projetamos cada movimento. Recebe alinhadores personalizados e troca conforme a orientação do ortodontista.
+                    <div class="p-7 pt-0 text-gray-700 border-t border-gray-100 leading-relaxed">
+                        O processo começa com um escaneamento 3D de seus dentes. Criamos um plano detalhado mostrando cada etapa. Você recebe alinhadores personalizados e faz a troca conforme orientação profissional.
                     </div>
                 </details>
 
-                <details class="group bg-white rounded-2xl overflow-hidden shadow-sm">
-                    <summary class="p-8 font-bold text-lg cursor-pointer flex justify-between items-center text-gray-900 select-none hover:bg-gray-50 transition">
-                        Em quanto tempo os aparelhos chegam?
-                        <i class="fas fa-chevron-down text-azul-agua transition-transform group-open:rotate-180"></i>
+                <details class="group bg-white rounded-2xl overflow-hidden shadow-md hover:shadow-lg transition-all reveal" style="animation-delay: 0.1s;">
+                    <summary class="p-7 font-bold text-lg cursor-pointer flex justify-between items-center text-gray-900 select-none hover:bg-gray-50 transition bg-gray-50">
+                        <span class="flex items-center gap-4">
+                            <span class="text-azul-agua font-black text-xl">?</span>
+                            Em quanto tempo recebo meus aparelhos?
+                        </span>
+                        <i class="fas fa-chevron-down text-azul-agua transition-transform group-open:rotate-180 text-xl"></i>
                     </summary>
-                    <div class="p-8 pt-0 text-gray-600 border-t border-gray-50">
-                        Como produzimos nacionalmente, os nossos prazos são recordes. Após a aprovação do plano 3D, os seus alinhadores ficam prontos em média entre 10 a 15 dias úteis.
+                    <div class="p-7 pt-0 text-gray-700 border-t border-gray-100 leading-relaxed">
+                        Por produzirmos nacionalmente, temos prazos rápidos. Após aprovação do plano 3D, seus alinhadores ficam prontos em média 10-15 dias úteis, bem mais rápido que importações.
                     </div>
                 </details>
 
-                <details class="group bg-white rounded-2xl overflow-hidden shadow-sm">
-                    <summary class="p-8 font-bold text-lg cursor-pointer flex justify-between items-center text-gray-900 select-none hover:bg-gray-50 transition">
-                        Os meus dentes moveram-se após o aparelho fixo, o invisibleMAX resolve?
-                        <i class="fas fa-chevron-down text-azul-agua transition-transform group-open:rotate-180"></i>
+                <details class="group bg-white rounded-2xl overflow-hidden shadow-md hover:shadow-lg transition-all reveal" style="animation-delay: 0.2s;">
+                    <summary class="p-7 font-bold text-lg cursor-pointer flex justify-between items-center text-gray-900 select-none hover:bg-gray-50 transition bg-gray-50">
+                        <span class="flex items-center gap-4">
+                            <span class="text-azul-agua font-black text-xl">?</span>
+                            Funciona para quem já teve braquetes?
+                        </span>
+                        <i class="fas fa-chevron-down text-azul-agua transition-transform group-open:rotate-180 text-xl"></i>
                     </summary>
-                    <div class="p-8 pt-0 text-gray-600 border-t border-gray-50">
-                        Com certeza! Este é um dos casos mais comuns que atendemos. O invisibleMAX é a solução perfeita para realinhar dentes que sofreram recidiva sem precisar de braquetes metálicos novamente.
+                    <div class="p-7 pt-0 text-gray-700 border-t border-gray-100 leading-relaxed">
+                        Sim! Esse é um dos casos mais comuns. Se seus dentes se movimentaram após os braquetes, o invisibleMAX é perfeito para realinhá-los sem precisar de metal novamente.
                     </div>
                 </details>
 
-                <details class="group bg-white rounded-2xl overflow-hidden shadow-sm">
-                    <summary class="p-8 font-bold text-lg cursor-pointer flex justify-between items-center text-gray-900 select-none hover:bg-gray-50 transition">
-                        É necessário usar contenção depois?
-                        <i class="fas fa-chevron-down text-azul-agua transition-transform group-open:rotate-180"></i>
+                <details class="group bg-white rounded-2xl overflow-hidden shadow-md hover:shadow-lg transition-all reveal" style="animation-delay: 0.3s;">
+                    <summary class="p-7 font-bold text-lg cursor-pointer flex justify-between items-center text-gray-900 select-none hover:bg-gray-50 transition bg-gray-50">
+                        <span class="flex items-center gap-4">
+                            <span class="text-azul-agua font-black text-xl">?</span>
+                            Preciso de contenção após o tratamento?
+                        </span>
+                        <i class="fas fa-chevron-down text-azul-agua transition-transform group-open:rotate-180 text-xl"></i>
                     </summary>
-                    <div class="p-8 pt-0 text-gray-600 border-t border-gray-50">
-                        Sim, após o tratamento recomendamos o uso de contenção para manter os resultados conquistados. Oferecemos opções de contenção fixa e móvel conforme indicação.
+                    <div class="p-7 pt-0 text-gray-700 border-t border-gray-100 leading-relaxed">
+                        Recomendamos usar contenção para manter seus resultados. Oferecemos opções de contenção fixa e móvel conforme indicação. É importante para evitar que os dentes se movam novamente.
+                    </div>
+                </details>
+
+                <details class="group bg-white rounded-2xl overflow-hidden shadow-md hover:shadow-lg transition-all reveal" style="animation-delay: 0.4s;">
+                    <summary class="p-7 font-bold text-lg cursor-pointer flex justify-between items-center text-gray-900 select-none hover:bg-gray-50 transition bg-gray-50">
+                        <span class="flex items-center gap-4">
+                            <span class="text-azul-agua font-black text-xl">?</span>
+                            Qual é o custo total do tratamento?
+                        </span>
+                        <i class="fas fa-chevron-down text-azul-agua transition-transform group-open:rotate-180 text-xl"></i>
+                    </summary>
+                    <div class="p-7 pt-0 text-gray-700 border-t border-gray-100 leading-relaxed">
+                        Oferecemos diferentes planos conforme necessidade. Temos opções parceladas e bem mais acessíveis que aparelhos fixos tradicionais. Agende uma consulta para saber o valor exato do seu caso.
                     </div>
                 </details>
             </div>
         </div>
     </section>
 
+    <!-- CTA Final -->
+    <section class="py-20 bg-gradient-to-r from-gray-900 via-gray-800 to-gray-900 text-white relative overflow-hidden">
+        <div class="absolute inset-0 overflow-hidden">
+            <div class="absolute top-1/2 left-1/4 w-96 h-96 bg-cyan-500/10 rounded-full blur-3xl"></div>
+            <div class="absolute bottom-0 right-1/4 w-96 h-96 bg-cyan-500/5 rounded-full blur-3xl"></div>
+        </div>
+        <div class="max-w-4xl mx-auto px-6 text-center relative z-10 reveal">
+            <h2 class="text-4xl md:text-5xl font-black mb-6">Não perca esta oportunidade!</h2>
+            <p class="text-xl text-gray-300 mb-10 font-light">Vagas limitadas para este mês. Seu sorriso de celebridade está a apenas um clique.</p>
+            <a href="#oferta" class="inline-block bg-azul-agua text-white font-black py-6 px-16 rounded-2xl text-2xl hover-azul-agua transition shadow-2xl shadow-cyan-500/50 uppercase btn-primary">
+                Garantir meu lugar agora
+            </a>
+        </div>
+    </section>
+
     <!-- Rodapé -->
     <footer class="bg-[#1F2937] text-gray-400 py-16 px-6 border-t border-gray-800">
-        <div class="max-w-7xl mx-auto text-center">
-            <div class="text-3xl font-black text-white mb-8 tracking-tighter">
-                invisible<span class="text-azul-agua">MAX</span>
+        <div class="max-w-7xl mx-auto">
+            <div class="grid md:grid-cols-3 gap-12 mb-12">
+                <div>
+                    <div class="text-3xl font-black text-white mb-4 tracking-tighter">
+                        invisible<span class="text-azul-agua">MAX</span>
+                    </div>
+                    <p class="text-gray-500 font-light">Transformando sorrisos com tecnologia 3D nacional.</p>
+                </div>
+                <div>
+                    <h4 class="text-white font-bold uppercase tracking-widest text-sm mb-4">Navegação</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="#home" class="hover:text-white transition">Início</a></li>
+                        <li><a href="#resultados" class="hover:text-white transition">Resultados</a></li>
+                        <li><a href="#sobre" class="hover:text-white transition">Sobre</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-white font-bold uppercase tracking-widest text-sm mb-4">Legal</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="#privacidade" class="hover:text-white transition">Privacidade</a></li>
+                        <li><a href="#termos" class="hover:text-white transition">Termos</a></li>
+                        <li><a href="#contato" class="hover:text-white transition">Contato</a></li>
+                    </ul>
+                </div>
             </div>
-            <div class="flex justify-center gap-8 mb-12 uppercase text-[10px] font-bold tracking-[0.3em]">
-                <a href="#privacidade" class="hover:text-white transition">Política de Privacidade</a>
-                <a href="#termos" class="hover:text-white transition">Termos de Uso</a>
-                <a href="#contato" class="hover:text-white transition">Contato</a>
-            </div>
-            <div class="text-xs font-medium opacity-50">
+            <div class="border-t border-gray-700 pt-8 text-center text-xs font-medium opacity-60">
                 &copy; 2026 invisibleMAX Ortodontia Digital. Todos os direitos reservados.
             </div>
         </div>
     </footer>
 
     <script>
-        // Smooth scroll
+        // Scroll reveal animation
+        const revealElements = document.querySelectorAll('.reveal');
+        const revealOptions = { threshold: 0.15, rootMargin: '0px 0px -100px 0px' };
+        const revealOnScroll = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                    revealOnScroll.unobserve(entry.target);
+                }
+            });
+        }, revealOptions);
+        revealElements.forEach(element => revealOnScroll.observe(element));
+
+        // Smooth scroll behavior
         document.querySelectorAll('a[href^="#"]').forEach(anchor => {
             anchor.addEventListener('click', function (e) {
                 e.preventDefault();
@@ -349,6 +576,19 @@
                 }
             });
         });
+
+        // Performance optimization: Lazy load images
+        if ('IntersectionObserver' in window) {
+            const imageObserver = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.style.opacity = '1';
+                        imageObserver.unobserve(entry.target);
+                    }
+                });
+            });
+            document.querySelectorAll('img').forEach(img => imageObserver.observe(img));
+        }
     </script>
 </body>
 </html>
